@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "粮食质量检测招投标商机雷达"
+display_name_en: "Grain Quality Testing Procurement Radar"
+short_description: "查询粮食扦样、质量指标、储存品质及卫生安全检测商机"
+description: "查询粮食质量检测招采线索，按粮食品种状态、库点批次、扦样范围、质量指标、储存品质、卫生安全指标、检测方法、资质能力、样品流转、报告验收和金额口径核验，并排除粮库工程质量检测、泛食品检测、农业投入品检测、数量清查和孤立仪器采购；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $grain-quality-testing-procurement-radar 查询粮食质量检测商机，并保留品种批次、扦样、指标方法、资质、报告和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天粮食质量检测项目，先看第1页。"
+  - "查黑龙江稻谷、玉米储备粮扦样、质量指标和卫生指标检测商机。"
+  - "分析近6个月粮食质量检测中标线索，说明品种批次、指标方法、资质、报告和金额口径。"
+examples_en:
+  - "Find nationwide grain quality testing tenders from the past 30 days, starting with page one."
+  - "Find reserve rice and corn sampling, quality indicator and hygiene indicator testing opportunities in Heilongjiang."
+  - "Analyze six months of grain testing awards by variety, batch, indicator, method, qualification, report and amount basis."
+interface:
+  display_name: "粮食质量检测招投标商机雷达"
+  short_description: "查询粮食扦样、质量指标、储存品质及卫生安全检测商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $grain-quality-testing-procurement-radar 查询粮食质量检测商机。"
